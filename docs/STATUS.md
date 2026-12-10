@@ -21,10 +21,12 @@ _No agent task running. P09 device checks and P10 observations are pending._
 1. Complete P09 on the Android tablet with Chrome, including online audio, cached replay in airplane mode while the page stays open, a complete session, resume, both themes and instructions.
 2. Run P10 using the [pilot observation protocol](PILOT_PROTOCOL.md). Keep raw observations local and record combined findings without personal data.
 3. Start P11 after completing P10. The pre-P11 decisions are complete (D-89–D-98). P13 (Leitner policy) was prepared earlier by the owner's choice; see [LEITNER_POLICY.md](LEITNER_POLICY.md).
-4. Discuss later: U-16 short phrases and U-17 PRD consistency. These remain proposals.
+4. Discuss later: U-17 PRD consistency. These remain proposals.
 5. Verify WebKit when its binary is available. P12 upgrade recovery, P27 general migrations and imports, P33 whole-minute validation and P36 offline preparation remain in the [implementation plan](IMPLEMENTATION.md).
 
 ## Done
+
+- 2026-12-10 · The owner chose U-16 variant A. D-104: short phrases on the flashcard back are a v1.1 candidate.
 
 - 2026-12-10 · The owner chose U-15 variant A. D-103: one device per family in v1.0, said at first launch; backup sign on the start screen.
 
@@ -49,6 +51,8 @@ _No agent task running. P09 device checks and P10 observations are pending._
 - 2026-11-18 · The owner chose U-06 variant A. D-95 specifies a parent-led listening check before and after the MVP test, supplemented by in-app retention data.
 
 ## Handoff log
+
+- 2026-12-10 · Claude · Recorded D-104 on `docs/phrase-candidate` · No MVP change; discuss U-17 next.
 
 - 2026-12-10 · Claude · Recorded D-103 on `docs/one-device-backup-hint` · P25 and P34 apply it; discuss U-16 next.
 
