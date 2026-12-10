@@ -70,6 +70,7 @@ The personas below describe the initial MVP users. Older primary-school pupils a
 - **Family tree**: shared sibling goal.
 - New exercise types: **Memory (pairs)**, **Spell the word from letters**.
 - English level 3.
+- Candidate: a second recording of each word in a short phrase (e.g. „It's a cat.”) on the flashcard back, without new exercise types or grading (D-104).
 - Candidate: context questions (F-11), e.g. "What colour is a banana?" with colour choices. Before scheduling, define the prompt language, audio and content by category (D-98).
 - Candidate: own SVG stickers and avatars on top of the open emoji set (D-18), if the MVP test confirms the need.
 
@@ -414,3 +415,4 @@ Use the criteria below to assess return use, progress and listening comprehensio
 | D-101 | U-13, variant B, selected on 2026-12-10. Picture-to-word (F-10) unlocks for a word only after correct listen-and-tap answers (F-09) on at least two different local calendar dates, so reading starts with words the child recognises reliably rather than by a lucky guess. Replaces the single-answer trigger of D-70. A parent on/off setting for reading exercises can be reconsidered after P29A (F-35). |
 | D-102 | U-14, variant A, selected on 2026-12-10. For each new lesson the agent checks every English word against a British pronunciation reference (e.g. Cambridge Dictionary, UK), flags doubtful words and records the result in provenance; the owner then listens to every clip and decides (section 7, D-83). |
 | D-103 | U-15, variant A, selected on 2026-12-10. In v1.0, recommend one device per family and say at first launch that progress stays on that device until sync (v1.1). The start screen shows a small sign for the parent when the last backup is older than 7 days or missing, in addition to the parent-panel reminder (F-01, F-37, D-04, D-97). |
+| D-104 | U-16, variant A, selected on 2026-12-10. Short phrases are a v1.1 candidate: a second recording per word in a simple phrase (e.g. „It's a cat.”) on the flashcard back, ungraded, without new exercise types. Not part of the MVP or P29A (section 5, D-93). |
