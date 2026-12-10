@@ -62,7 +62,7 @@ The personas below describe the initial MVP users. Older primary-school pupils a
 | Parent panel | Profiles with parent-set starting level (F-17), summaries, difficult words, settings, PIN |
 | Themes | "Electric" and "Neon", switchable |
 | Data storage | Local in the browser (through a dedicated data layer) |
-| Devices | Computer and tablet, touch and mouse, portrait and landscape |
+| Devices | Computer and tablet, touch and mouse, portrait and landscape; one device per family recommended until sync (D-103) |
 
 ### v1.1
 
@@ -96,7 +96,7 @@ The personas below describe the initial MVP users. Older primary-school pupils a
 
 ### 6.1 Profiles
 
-- **F-01** The start screen shows profile tiles (avatar + nickname). Tapping one starts that child's session.
+- **F-01** The start screen shows profile tiles (avatar + nickname). Tapping one starts that child's session. When the last backup is older than 7 days (or none exists), the start screen shows a small, unobtrusive sign for the parent that leads to the backup screen; it does not interrupt the child (F-37, D-103).
 - **F-02** Each profile has its own progress, stars, album, timer and weekly goal.
 - **F-03** Only the parent creates and edits profiles (parent panel).
 
@@ -176,7 +176,7 @@ The personas below describe the initial MVP users. Older primary-school pupils a
 - **F-28** "Difficult words" list: for each word and profile, use the most recent up to 5 checked answers in the retained answer history (N-12). A word is difficult when this window contains at least 2 wrong answers; with fewer than 5 answers, apply the same threshold to the available answers. Re-evaluate the list as the window changes: a word leaves when fewer than 2 wrong answers remain. Use recent performance rather than lifetime error totals; ungraded audio failures (F-41) are not answers and do not enter this window (D-39, D-68). Show a short suggestion next to the difficult-word list: „Odtwórz słowo i poproś dziecko, żeby wskazało obrazek” (D-96).
 - **F-29** Settings: time limit for the break reminder and reward rules (F-23, F-24), auto voice-over on/off, theme, change PIN. The suggested daily target is shared across profiles (F-44, D-92).
 - **F-30** Backup: export all profiles, progress and app settings to a file, and import a backup to restore them. Import replaces all existing data (no merging). The backup is validated first; an invalid backup never replaces current data. Replacement is all-or-nothing: if the import fails, existing data remains unchanged; report the failure and allow retry (N-13, D-64). Before import the app explains that current data will be overwritten and asks for explicit confirmation (D-27). Merging imports from several sources is a later-version candidate.
-- **F-37** Data durability: request persistent browser storage when supported and check whether it was granted. If protection is refused or unavailable but ordinary progress saving works, learning remains available; explain the limited protection in the parent panel and keep backup reminders. On first launch, show the parent how to add the app to the home screen; installation can help storage protection depending on browser policy, but does not guarantee permanent retention. Do not claim that requesting persistence or installing the app guarantees data safety. The parent panel reminds the parent to export a backup when the last one is older than 7 days (D-50, D-66). Actual progress-save failure pauses the session as specified in F-43 (D-65).
+- **F-37** Data durability: request persistent browser storage when supported and check whether it was granted. If protection is refused or unavailable but ordinary progress saving works, learning remains available; explain the limited protection in the parent panel and keep backup reminders. On first launch, show the parent how to add the app to the home screen; installation can help storage protection depending on browser policy, but does not guarantee permanent retention. Do not claim that requesting persistence or installing the app guarantees data safety. The parent panel reminds the parent to export a backup when the last one is older than 7 days (D-50, D-66). Actual progress-save failure pauses the session as specified in F-43 (D-65). On first launch, also explain that progress stays on this device and recommend using one device per family until sync (v1.1) (D-103).
 
 ### 6.9 Themes
 
@@ -292,7 +292,7 @@ Use the criteria below to assess return use, progress and listening comprehensio
 |---|---|---|
 | Voice-over quality differs between devices | poor pronunciation on some hardware | bundled audio files (D-47); local-only speech synthesis as fallback (D-62); retry without grading when required audio is unavailable (F-41); test on the Android tablet and computer, and retest if moving to iPad |
 | Children get bored quickly | drop in consistency | short sessions, mixed exercise types, themed stickers; observe whether exercises feel repetitive in the P29A family test (D-98) |
-| No sync in the MVP confuses children | "where are my stars?" | clear information for the parent; progress export; v1.1 right after tests |
+| No sync in the MVP confuses children | "where are my stars?" | recommend one device per family at first launch (D-103); backup sign on the start screen; progress export; v1.1 right after tests |
 | Children bypass the limit by switching profiles | time exceeded | parent panel shows actual time; conversation instead of blocking |
 | Browser data cleared | progress lost in v1.0 | persistent storage, home-screen install and backup reminder (F-37); backup export (F-30); sync in v1.1 |
 | Scope creep | MVP delayed | stick to v1.0 scope; new ideas go to the backlog |
@@ -413,3 +413,4 @@ Use the criteria below to assess return use, progress and listening comprehensio
 | D-100 | U-12, variant A, selected on 2026-12-10. Instructions play automatically at the first exercise of each type in a session when automatic voice-over is on; every child-facing problem screen has one large retry button and a short spoken request to call a parent, with final texts approved before recording (F-46, F-07, F-41, F-43, D-88). |
 | D-101 | U-13, variant B, selected on 2026-12-10. Picture-to-word (F-10) unlocks for a word only after correct listen-and-tap answers (F-09) on at least two different local calendar dates, so reading starts with words the child recognises reliably rather than by a lucky guess. Replaces the single-answer trigger of D-70. A parent on/off setting for reading exercises can be reconsidered after P29A (F-35). |
 | D-102 | U-14, variant A, selected on 2026-12-10. For each new lesson the agent checks every English word against a British pronunciation reference (e.g. Cambridge Dictionary, UK), flags doubtful words and records the result in provenance; the owner then listens to every clip and decides (section 7, D-83). |
+| D-103 | U-15, variant A, selected on 2026-12-10. In v1.0, recommend one device per family and say at first launch that progress stays on that device until sync (v1.1). The start screen shows a small sign for the parent when the last backup is older than 7 days or missing, in addition to the parent-panel reminder (F-01, F-37, D-04, D-97). |
